@@ -3,6 +3,4 @@ pragma solidity ^0.8.13;
 
 import {Test, console} from "forge-std/Test.sol";
 
-contract GenesisBadgeTest is Test {
-// Test code for GenesisBadge1155 would go here
-}
+contract GenesisBadgeTest is Test {}
